@@ -11,6 +11,7 @@ const PROFILE_SELECT = {
   phone: true,
   emailVerifiedAt: true,
   createdAt: true,
+  isTfaEnabled: true,
 } satisfies Prisma.UserSelect;
 
 @Injectable()
